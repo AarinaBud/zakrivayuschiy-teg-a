@@ -1,1 +1,1 @@
-https://github.com/tutlyr/zakrivayuschiy-teg-ad
+https://github.com/AarinaBud/zakrivayuschiy-teg-a
